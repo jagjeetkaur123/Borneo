@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Borneo | Malaysian Coffee, Tea & Chocolate</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">Borneo</div>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Malaysia’s Special Coffee, Tea & Chocolate</h1>
+        <p>Beautifully packed, small‑batch selections from Borneo—crafted for gifting, sharing, and slow moments at home.</p>
+        <div class="hero-actions">
+          <a href="products.html" class="btn primary">View Products</a>
+          <a href="order.html" class="btn secondary">Place an Order</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/images/coffee.jpg" alt="Borneo coffee">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Borneo. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

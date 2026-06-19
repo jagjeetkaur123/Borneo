@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Borneo | Products</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">Borneo</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Carefully selected coffee, black tea, and chocolate bottles—repacked into elegant, gift‑ready formats.</p>
+    </div>
+  </section>
+
+  <section class="section section-light" id="coffee">
+    <div class="container product-section">
+      <div class="product-image">
+        <img src="assets/images/coffee.jpg" alt="Coffee">
+      </div>
+      <div class="product-info">
+        <h2>Malaysian Coffee Gift Box</h2>
+        <p>Instant Malaysian coffee sachets presented in a premium box with decorative filling.</p>
+        <a href="order.html" class="btn primary">Order Coffee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tea">
+    <div class="container product-section">
+      <div class="product-image">
+        <img src="assets/images/tea.jpg" alt="Tea">
+      </div>
+      <div class="product-info">
+        <h2>Black Tea Bottles</h2>
+        <p>Smooth, comforting black tea repacked into clean, modern bottles.</p>
+        <a href="order.html" class="btn primary">Order Tea</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light" id="chocolate">
+    <div class="container product-section">
+      <div class="product-image">
+        <img src="assets/images/chocolate.jpg" alt="Chocolate">
+      </div>
+      <div class="product-info">
+        <h2>Chocolate Bottles</h2>
+        <p>Premium chocolate bottles arranged in stylish boxes.</p>
+        <a href="order.html" class="btn primary">Order Chocolate</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Borneo. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
