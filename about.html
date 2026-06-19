@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <title>Borneo | About</title>
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="description" content="Learn about Borneo's premium Malaysian coffee, tea, and chocolate gift collections and our commitment to quality.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-
 <header class="site-header">
   <div class="container header-inner">
-    <div class="logo">Borneo</div>
+    <a class="logo" href="index.html">Borneo</a>
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="products.html">Products</a>
@@ -19,32 +19,37 @@
     </nav>
   </div>
 </header>
-
 <main>
-  <section class="page-hero">
+  <section class="page-hero page-hero-compact">
     <div class="container">
       <h1>About Borneo</h1>
-      <p>A small business with a simple idea: take the flavours we love and present them beautifully.</p>
+      <p>Borneo is a premium brand dedicated to sharing the finest Malaysian coffee, tea, and chocolate with elegant styling, thoughtful curation, and personal service.</p>
     </div>
   </section>
-
   <section class="section section-light">
-    <div class="container">
-      <h2>Our Story</h2>
-      <p>Borneo was created to share Malaysia’s special coffee, black tea, and chocolate in a way that feels thoughtful and premium.</p>
+    <div class="container split-grid">
+      <div>
+        <h2>Our story</h2>
+        <p>Founded to honour the rich flavours of Malaysia and Borneo, our small team sources ingredients with care and presents them in a polished, gift-ready manner. We believe exceptional taste should be delivered with confidence and clarity.</p>
+      </div>
+      <div>
+        <h2>What we stand for</h2>
+        <ul class="story-list">
+          <li>Premium ingredients selected for flavour and consistency.</li>
+          <li>Refined packaging and effortless ordering.</li>
+          <li>Responsive support for custom gifting and bulk requests.</li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="container footer-inner">
     <p>© <span id="year"></span> Borneo. All rights reserved.</p>
   </div>
 </footer>
-
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
-
 </body>
 </html>
